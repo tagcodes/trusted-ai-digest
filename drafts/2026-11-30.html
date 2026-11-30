@@ -1,0 +1,134 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trusted AI Digest 2026-11-30</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;padding:20px 16px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<tr><td style="padding:0 0 20px 0">
+  <h1 style="margin:0;font-size:22px;color:#111">Trusted AI Digest</h1>
+  <p style="margin:4px 0 0 0;font-size:14px;color:#666">Week of 2026-11-30 · 5 paste-once upgrades for Claude Code</p>
+</td></tr>
+
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Bug Remediation Skill</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When Claude reports a bug</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Create the skill directory
+mkdir -p ~/.claude/skills/bug-remediation-generator
+
+# Write the SKILL.md file with YAML frontmatter
+cat &gt; ~/.claude/skills/bug-remediation-generator/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Bug Remediation Generator
+description: Use automatically when Claude reports a bug, generating a remediation patch, unit tests, backported fixes, and detection rules.
+---
+EOF
+
+# Append a backup trigger line to the personal CLAUDE.md
+echo &quot;- After Claude reports a bug, use the Bug Remediation Generator skill.&quot; &gt;&gt; ~/.claude/CLAUDE.md
+
+# Ask Claude to confirm the files were saved
+echo &quot;Skill installed. Please confirm the files were saved.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/server-firmware-vulnerability" style="color:#1a56db">Source: Finding and fixing an 18-year-old vulnerability in server firmware</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Full Codebase Inspection Skill</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you request a full codebase security audit.</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Install Full Codebase Inspection skill
+
+# 1. Create the skill file
+write file &quot;~/.claude/skills/full-codebase-inspection/SKILL.md&quot; with the following content:
+---
+name: Full Codebase Inspection
+description: Use automatically when you are asked to perform a full codebase security audit.
+---
+When invoked, Claude will:
+- Access the entire repository.
+- Systematically traverse all files and directories.
+- Identify obscure paths, hidden entry points, and rarely exercised branches.
+- Produce a detailed security report with findings and mitigation suggestions.
+
+# 2. Add a backup trigger
+append the line &quot;- After you ask for a full codebase security audit, use the Full Codebase Inspection skill.&quot; to &quot;~/.claude/CLAUDE.md&quot;
+
+# 3. Confirmation
+Please confirm that both files have been saved.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/server-firmware-vulnerability" style="color:#1a56db">Source: Finding and fixing an 18-year-old vulnerability in server firmware</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Assess Rewrite Performance</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When I need to evaluate performance gains vs added complexity of a code rewrite.</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">mkdir -p ~/.claude/skills/assess-rewrite-performance
+
+cat &gt; ~/.claude/skills/assess-rewrite-performance/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Assess Rewrite Performance
+description: Use automatically when I am evaluating whether an incremental rewrite will give real performance gains versus added complexity.
+---
+# Assess Rewrite Performance Skill
+
+When you receive a request to assess a potential code rewrite for performance improvements, follow these steps:
+1. Identify the current performance baseline.
+2. Estimate the expected gain from the rewrite.
+3. Estimate the added complexity (e.g., new code, maintenance burden).
+4. Compare the gain to the complexity cost.
+5. Provide a recommendation: proceed, defer, or seek alternative optimizations.
+
+Use this skill to help decide if a full rewrite is justified.
+EOF
+
+echo &quot;- After I am evaluating whether an incremental rewrite will give real performance gains versus added complexity, use the Assess Rewrite Performance skill.&quot; &gt;&gt; ~/.claude/CLAUDE.md
+
+echo &quot;Skill installed. Please confirm the files were saved.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/migrating-api-to-rust" style="color:#1a56db">Source: Migrating our Messages API to Rust</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Stage New Files for Diff</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When reviewing diffs in a fresh repository</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">Please create the file at ~/.claude/commands/git-add-n.md with the following content:
+```
+# /git-add-n
+
+**Description:** Stage all new files without adding their contents, so they appear in the diff view.
+
+**Steps:**
+1. Run `git add -N .`
+2. Run `git status` to verify the files are staged as intent‑only.
+```
+After creating the file, confirm the file was saved.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" style="color:#1a56db">Source: v2.1.331</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Track LLM Request Details</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When analyzing LLM request performance or cost</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Install the &quot;Track LLM Request Details&quot; skill
+
+# 1. Create the skill directory
+mkdir -p ~/.claude/skills/track-llm-request-details
+
+# 2. Write the skill definition
+cat &gt; ~/.claude/skills/track-llm-request-details/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Track LLM Request Details
+description: Use automatically when analyzing LLM request performance or cost to monitor gen_ai.* fields in claude_code.llm_request trace spans.
+---
+This skill adds monitoring for gen_ai.usage.*, gen_ai.response.model, and gen_ai.operation.name in the `claude_code.llm_request` trace spans.
+EOF
+
+# 3. Add a backup trigger to your personal CLAUDE.md
+echo &quot;- After analyzing LLM request performance or cost, use the Track LLM Request Details skill.&quot; &gt;&gt; ~/.claude/CLAUDE.md
+
+# 4. Confirm installation
+echo &quot;Skill installed. Please confirm the file was saved.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" style="color:#1a56db">Source: v2.1.331</a></p>
+</td></tr>
+<tr><td style="padding:12px 0 0 0;font-size:12px;color:#888;border-top:1px solid #eee">Every tip comes from a verified person at an AI lab or an official company page.</td></tr>
+</table></body></html>

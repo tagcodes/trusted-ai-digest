@@ -1,0 +1,404 @@
+{
+  "feed_errors": [],
+  "dropped": [
+    {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "title": "sqlite-utils 4.2.2",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "title": "datasette-charts 0.5a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "title": "datasette-charts 0.4a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "title": "datasette-mcp 0.4",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+      "title": "Quoting Jack Despain Zhou",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+      "title": "Quoting Scott Aaronson",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+      "title": "datasette-charts 0.3a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "title": "Three LLM inflection points in twelve months",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
+      "title": "datasette-charts 0.2a1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+      "title": "datasette-charts 0.2a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
+      "title": "datasette-agent 0.7a1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+      "title": "Ladybird's first alpha release",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Plan the code structure before prompting Claude to generate it",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Incorporate continuous evaluation loops (e.g., automated tests) into the generation process",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Design generated code to be easily editable, assuming the model will cover only 70\u201180% of intent",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Collect rich, contextual user feedback during coding sessions, not just thumbs\u2011up/down",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Start from open\u2011weights models as a base and be ready to swap them frequently",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/canva/",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "practice": "Expose Claude\u2011generated capabilities via API/MCP so internal teams can build custom workflows",
+      "reason": "speaker 'Stef Corazza' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Use the 16-line deep-research skill with 3\u20135 research angles, parallel subagents capped at 8\u201312 steps, primary sources only, and stalled-worker cancellation.",
+      "reason": "speaker '@_philschmid' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Enable deferred tool loading so new tool definitions are appended at the end, preserving the cache prefix and reducing token usage.",
+      "reason": "speaker '@0xLogicrw' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Apply HyperHarness to generate per\u2011user memory harnesses in one pass, cutting answer\u2011time tokens by ~90% compared to long\u2011context prompting.",
+      "reason": "speaker '@dair_ai' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Use training\u2011free looping by running frozen model layers multiple half\u2011step passes to improve task accuracy without weight changes.",
+      "reason": "speaker '@ben_burtenshaw' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Adopt code\u2011as\u2011policies instead of plain tool use for robot harness tasks, leveraging camera calibration for higher performance.",
+      "reason": "speaker '@pham_blnh' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Use Inkling 2 Mini for open\u2011ended Hugging Face CLI/MCP queries to achieve better results than larger models.",
+      "reason": "speaker '@NielsRogge' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "practice": "Integrate the open harness adapter for pi trained with AsyncGRPOTrainer to achieve base\u2011model accuracy with ~40% fewer output tokens.",
+      "reason": "speaker '@yb2698' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
+      "practice": "Design training tasks that are just slightly beyond the current model's capabilities",
+      "reason": "speaker 'Gabe Greenberg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
+      "practice": "Build a verifier to automatically score model outputs against expected results",
+      "reason": "speaker 'Gabe Greenberg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Use coding agents for Bash and Python automation tasks",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Start with an open\u2011weight model and post\u2011train a smaller model on your own tools and queries",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Implement request throttling and pause/resume logic to handle provider rate\u2011limits and spikes",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Create a unified data layer that matches records across CRM and other sources so agents can see them together",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Execute CLI commands in a cloud sandbox for safety",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Use an automatic model router to select the best model per task instead of manual selection",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Use BullMQ (or similar) to manage agent job queues",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Monitor inference demand and scaling issues with a tool like LangSmith",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+      "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
+      "practice": "Spend time tuning a system prompt for tool\u2011loop agents to improve reliability",
+      "reason": "speaker 'Jeff Barg' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+      "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
+      "practice": "Edit the size of a rock in the /human folder and immediately test the throw",
+      "reason": "speaker 'Thariq Shihipar' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+      "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
+      "practice": "Build a personal UI tool (e.g., a Mac Dock) that switches modes to help notice distraction",
+      "reason": "speaker 'Thariq Shihipar' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+      "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
+      "practice": "Define a set of actions for a decision model so it can choose among them during development",
+      "reason": "speaker 'Thariq Shihipar' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Migrate Claude API client from Python to Rust for better performance and deterministic behavior",
+      "reason": "speaker 'Anthropic' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Update guardrails to match the current model version to avoid slowdown",
+      "reason": "speaker 'Phil Schmid' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Profile and reduce GPU waste in agents, as agents can waste ~48% of GPU time",
+      "reason": "speaker 'ComputeWise' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Offload routine subtasks to a local model to cut frontier model cost by 59\u201367%",
+      "reason": "speaker 'Delegent' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Use NVIDIA's TimeTravelContainer for fast environment cloning (84x faster)",
+      "reason": "speaker 'NVIDIA' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Employ vLLM-GR to enable beam search with shared KV for generative recommendation",
+      "reason": "speaker 'vLLM-GR' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Use Legion and Msgboard open-source tools to manage large numbers of agents",
+      "reason": "speaker 'Hugging Face' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "practice": "Use preemptible GPUs with short checkpoint windows to lower compute cost",
+      "reason": "speaker 'Together' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "practice": "Install Claude artifacts as desktop applications to get persistent connectors and notifications",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "practice": "Use MCP Tasks for long\u2011running server operations to offload work and keep Claude Code responsive",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "practice": "Include explicit sandbox rules in the system prompt to reduce sandbox\u2011escape probing",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "practice": "Use the /ship command in Claude Code to open a PR, get automated reviews, and address feedback and failing checks.",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "practice": "Enable Claude Ship repo-wide by setting an approval policy stored in the repository, similar to an enhanced CODEOWNERS file.",
+      "reason": "speaker 'enterprise' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "practice": "Activate Zero Data Retention (ZDR) with Enterprise Frontier Safeguards to store encrypted traffic copies in your own storage and have automated misuse checks.",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    }
+  ],
+  "practices": 22,
+  "cards": [
+    {
+      "title": "Bug Remediation Skill",
+      "when": "When Claude reports a bug",
+      "mechanism": "skill",
+      "install_prompt": "# Create the skill directory\nmkdir -p ~/.claude/skills/bug-remediation-generator\n\n# Write the SKILL.md file with YAML frontmatter\ncat > ~/.claude/skills/bug-remediation-generator/SKILL.md <<'EOF'\n---\nname: Bug Remediation Generator\ndescription: Use automatically when Claude reports a bug, generating a remediation patch, unit tests, backported fixes, and detection rules.\n---\nEOF\n\n# Append a backup trigger line to the personal CLAUDE.md\necho \"- After Claude reports a bug, use the Bug Remediation Generator skill.\" >> ~/.claude/CLAUDE.md\n\n# Ask Claude to confirm the files were saved\necho \"Skill installed. Please confirm the files were saved.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "source_title": "Finding and fixing an 18-year-old vulnerability in server firmware"
+    },
+    {
+      "title": "Full Codebase Inspection Skill",
+      "when": "When you request a full codebase security audit.",
+      "mechanism": "skill",
+      "install_prompt": "# Install Full Codebase Inspection skill\n\n# 1. Create the skill file\nwrite file \"~/.claude/skills/full-codebase-inspection/SKILL.md\" with the following content:\n---\nname: Full Codebase Inspection\ndescription: Use automatically when you are asked to perform a full codebase security audit.\n---\nWhen invoked, Claude will:\n- Access the entire repository.\n- Systematically traverse all files and directories.\n- Identify obscure paths, hidden entry points, and rarely exercised branches.\n- Produce a detailed security report with findings and mitigation suggestions.\n\n# 2. Add a backup trigger\nappend the line \"- After you ask for a full codebase security audit, use the Full Codebase Inspection skill.\" to \"~/.claude/CLAUDE.md\"\n\n# 3. Confirmation\nPlease confirm that both files have been saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "source_title": "Finding and fixing an 18-year-old vulnerability in server firmware"
+    },
+    {
+      "title": "Assess Rewrite Performance",
+      "when": "When I need to evaluate performance gains vs added complexity of a code rewrite.",
+      "mechanism": "skill",
+      "install_prompt": "mkdir -p ~/.claude/skills/assess-rewrite-performance\n\ncat > ~/.claude/skills/assess-rewrite-performance/SKILL.md <<'EOF'\n---\nname: Assess Rewrite Performance\ndescription: Use automatically when I am evaluating whether an incremental rewrite will give real performance gains versus added complexity.\n---\n# Assess Rewrite Performance Skill\n\nWhen you receive a request to assess a potential code rewrite for performance improvements, follow these steps:\n1. Identify the current performance baseline.\n2. Estimate the expected gain from the rewrite.\n3. Estimate the added complexity (e.g., new code, maintenance burden).\n4. Compare the gain to the complexity cost.\n5. Provide a recommendation: proceed, defer, or seek alternative optimizations.\n\nUse this skill to help decide if a full rewrite is justified.\nEOF\n\necho \"- After I am evaluating whether an incremental rewrite will give real performance gains versus added complexity, use the Assess Rewrite Performance skill.\" >> ~/.claude/CLAUDE.md\n\necho \"Skill installed. Please confirm the files were saved.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "source_title": "Migrating our Messages API to Rust"
+    },
+    {
+      "title": "Stage New Files for Diff",
+      "when": "When reviewing diffs in a fresh repository",
+      "mechanism": "command",
+      "install_prompt": "Please create the file at ~/.claude/commands/git-add-n.md with the following content:\n```\n# /git-add-n\n\n**Description:** Stage all new files without adding their contents, so they appear in the diff view.\n\n**Steps:**\n1. Run `git add -N .`\n2. Run `git status` to verify the files are staged as intent\u2011only.\n```\nAfter creating the file, confirm the file was saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+      "source_title": "v2.1.331"
+    },
+    {
+      "title": "Track LLM Request Details",
+      "when": "When analyzing LLM request performance or cost",
+      "mechanism": "skill",
+      "install_prompt": "# Install the \"Track LLM Request Details\" skill\n\n# 1. Create the skill directory\nmkdir -p ~/.claude/skills/track-llm-request-details\n\n# 2. Write the skill definition\ncat > ~/.claude/skills/track-llm-request-details/SKILL.md <<'EOF'\n---\nname: Track LLM Request Details\ndescription: Use automatically when analyzing LLM request performance or cost to monitor gen_ai.* fields in claude_code.llm_request trace spans.\n---\nThis skill adds monitoring for gen_ai.usage.*, gen_ai.response.model, and gen_ai.operation.name in the `claude_code.llm_request` trace spans.\nEOF\n\n# 3. Add a backup trigger to your personal CLAUDE.md\necho \"- After analyzing LLM request performance or cost, use the Track LLM Request Details skill.\" >> ~/.claude/CLAUDE.md\n\n# 4. Confirm installation\necho \"Skill installed. Please confirm the file was saved.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+      "source_title": "v2.1.331"
+    }
+  ]
+}
