@@ -1,0 +1,511 @@
+{
+  "feed_errors": [],
+  "dropped": [
+    {
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "datasette-llm 0.2a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "title": "Quoting Lawrence Lessig",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "title": "November sponsors-only newsletter",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "title": "datasette-graphql 3.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "title": "Quoting Matthew Prince",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "title": "datasette 1.0a47",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "title": "datasette 1.0a46",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "title": "ty 1.0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "title": "Quoting Josh Dunsterville",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "title": "datasette 1.0a45",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Diagnose AI task failures using the four\u2011bounds model (intelligence, efficiency, context, throughput) to pinpoint the limiting factor",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Mitigate context\u2011bound issues by adding organization\u2011wide Retrieval\u2011Augmented Generation (RAG) or a knowledge\u2011graph layer",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Reduce efficiency\u2011bound costs through model routing, post\u2011training, or switching to open\u2011source models",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Address throughput\u2011bound limits by monitoring GPU utilization or API rate limits and, if needed, adopting specialized ASICs (e.g., Cerebras, Groq)",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Apply the Theory of Constraints steps: identify, exploit, subordinate, elevate, then repeat the constraint\u2011removal cycle",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Give agents access to their own performance/production/token\u2011efficiency logs to create feedback loops that drive self\u2011improvement",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Prioritize high\u2011leverage interventions (information\u2011flow, feedback\u2011loop improvements) over low\u2011leverage tweaks (minor reasoning adjustments) for better ROI",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/aisys/",
+      "title": "The Case for AI Systems Engineering",
+      "practice": "Avoid overloading the identified bottleneck with excessive work\u2011in\u2011progress to prevent cycle\u2011time explosion (Little\u2019s Law)",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Use Recursive Language Models to split long prompts and allocate more compute to difficult sections",
+      "reason": "speaker 'Daniel Kim' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Apply Finetuning with Sampling by reshaping expert examples to resemble model's own outputs",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Use DFlash diffusion drafting to generate token drafts before finalizing",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Implement DSpark load\u2011aware verification to adjust verification effort based on server load",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Adopt looped\u2011transformer architectures and apply Fixed\u2011Point Reasoners to decide when to stop looping",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Reuse a transformer layer recurrently to gain capacity without extra parameters",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Use DeepSeek\u2011V4.1\u2011Flash with smaller KV caches for faster inference",
+      "reason": "speaker 'Lino Le Van' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Perform the Dead Salmons test by checking interpretability methods on untrained networks",
+      "reason": "speaker 'Lino Le Van' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Employ Continuous Latent Diffusion Language Model for planning text in continuous space",
+      "reason": "tip said by host 'swyx', not a verified guest"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Use Generative Modeling via Drifting to shift generation work into training for one\u2011pass sampling",
+      "reason": "speaker 'Lino Le Van' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Track experiments with the OpenResearch platform",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "practice": "Include video data during training even if inference skips future frames, as shown by Fast\u2011WAM",
+      "reason": "speaker 'Lino Le Van' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Disable subagents unless they provide measurable benefit",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Prefer Copilot Fusion harness for lower token usage and cost",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Choose Pi model over Claude Code for cost efficiency when performance is comparable",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Evaluate harness cost versus success; prioritize cheaper harnesses when success is similar",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Use Copilot CLI with response caps to limit output length",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Use CLI file access for collaborative tasks to outperform MCP",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "practice": "Manage Claude Code resources using Anthropic Terraform provider as code",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "practice": "Use Claude Code to halve development time, enabling small teams to deliver high\u2011value projects",
+      "reason": "speaker 'Eddie Siegel' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "practice": "Deploy Claude Code as an AI monitor that follows projects, flags risks, and alerts when the team drifts from the playbook",
+      "reason": "speaker 'Eddie Siegel' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "practice": "Before building a full product, assess whether Claude Code (or Claude Desktop) can solve the problem with minimal infrastructure",
+      "reason": "speaker 'Eddie Siegel' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "practice": "Set a quality floor using benchmark scores and route to the lowest\u2011cost eligible model via Tokedex token router",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "practice": "Price tokens up front before running a task to understand total cost",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "practice": "Track the number of turns and how much context is reused to evaluate run efficiency",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "practice": "Use the hybrid post\u2011quantum SSH key command to generate keys",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "practice": "Employ Perplexity's Code Mode to run JavaScript tools in parallel and filter outputs before they enter context",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "practice": "Use the Gemini API's new system_input step to change instructions or tools mid\u2011session without invalidating the cache",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "practice": "Leverage Anthropic's Terraform provider (public beta) to manage Managed Agents, workspaces, and keys as infrastructure code",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "practice": "Run an agent prompt that audits RSA/ECC/SHA\u20111/AES\u2011128 usage in your codebase",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Give Grok Bot early access to the team\u2019s knowledge bases and ask it the same questions you\u2019d ask coworkers",
+      "reason": "speaker 'Matt Palmer' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Let a bot sit in on meetings to capture ideas relevant to your work and bring them back later",
+      "reason": "speaker 'Lauren Tan' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Chain bots so one extracts feedback and hands it to another that launches cloud coding agents in Cursor Projects",
+      "reason": "speaker 'Matt Palmer' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Have a skill restate the task before it starts working to confirm understanding",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Use blind comparisons and rubrics to grade and evaluate agent skills",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Run an always\u2011on agent on a dedicated computer for continuous availability",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "title": "Deep Dive on Grok Bot 1.0 \u2014 Lauren Tan & Matt Palmer, SpaceXSI",
+      "practice": "Optimize bot skills with the SkillOpt tool",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "practice": "Use OpenAI Dots to triage bug reports, write and test fixes, and open pull requests.",
+      "reason": "speaker 'OpenAIDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "practice": "Use the OpenAI Developers plugin to migrate existing LLM apps to the Responses API.",
+      "reason": "speaker 'OpenAIDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "practice": "Adopt the Freehand minimal agent harness with a short prompt, a single bash tool, self-managed context, and a cost meter.",
+      "reason": "speaker 'dair_ai' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "practice": "Apply small LoRA adapters for Inkling 2 Mini to reduce overthinking in agent loops and improve token efficiency.",
+      "reason": "speaker 'yb2698' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "practice": "Use AtomicChat QLoRA models to cut output tokens by ~38% and reduce agent runtime.",
+      "reason": "speaker 'AtomicChat' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "practice": "Use the agent-eval-loop plugin and tune its configuration to increase the merge\u2011ready rate of Claude Code agent fixes",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "practice": "Adopt the ty 1.0 Python type checker to achieve faster type checking and lower memory usage",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "practice": "Implement the OSC 7577 terminal protocol to restore Claude Code agent sessions after server restarts",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "practice": "Upgrade to vLLM version 0.34.0 to enable GPU\u2011native suffix decoding for higher throughput",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "practice": "Use AI for code-making as well as code-breaking",
+      "reason": "speaker 'Anne Neuberger' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "practice": "Deploy hybrid cryptographic schemes and maintain crypto\u2011agility to outpace NIST\u2019s multi\u2011year timelines",
+      "reason": "speaker 'Anne Neuberger' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "practice": "Integrate Claude Code as an agent that can operate inside a repository and automatically run tests",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "practice": "Define agent interfaces using OpenAPI specifications as provided in AI Studio documentation",
+      "reason": "podcast tip with no identified speaker"
+    }
+  ],
+  "practices": 79,
+  "cards": [
+    {
+      "title": "Set Session Goal",
+      "when": "When you start a new Claude Code session",
+      "mechanism": "skill",
+      "install_prompt": "# Install the \"Set Goal\" skill\n\n# 1. Create the skill file\nWrite the following to `~/.claude/skills/set-goal/SKILL.md`:\n\n```yaml\n---\nname: Set Goal\ndescription: |\n  Use automatically when you start a new Claude Code session to set a clear, specific goal.\n---\n```\n\n# 2. Add a backup trigger\nAppend this line to `~/.claude/CLAUDE.md`:\n\n- After starting a new Claude Code session, use the Set Goal skill.\n\n# 3. Confirmation\nPlease confirm that both files have been saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source_title": "Wellbeing and AI use: A study of 2,000 Claude users"
+    },
+    {
+      "title": "Pause Before Opening",
+      "when": "When you feel the urge to open Claude Code without a defined purpose.",
+      "mechanism": "skill",
+      "install_prompt": "Please create the skill file at ~/.claude/skills/pause-before-opening/SKILL.md with the following content:\n---\nname: Pause Before Opening\ndescription: |\n  Use automatically when you attempt to start a new Claude Code session without a defined purpose.\n---\nThen append the following backup trigger line to ~/.claude/CLAUDE.md:\n- After you attempt to start a new Claude Code session without a defined purpose, use the Pause Before Opening skill.\nConfirm that both files have been saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source_title": "Wellbeing and AI use: A study of 2,000 Claude users"
+    },
+    {
+      "title": "Purposeful Task Tracker",
+      "when": "When planning your daily coding schedule with Claude Code",
+      "mechanism": "skill",
+      "install_prompt": "mkdir -p ~/.claude/skills/purposeful-task-tracker && cat > ~/.claude/skills/purposeful-task-tracker/SKILL.md <<'EOF'\n---\nname: Purposeful Task Tracker\ndescription: Use automatically after you create or edit your daily coding schedule with Claude Code, to log the purpose of each task instead of minutes.\n---\n# Purposeful Task Tracker\n\nWhen you finish planning your day, list each task with its purpose. Claude will record these purposes for later review.\nEOF\n\n# Append backup trigger to CLAUDE.md\necho \"- After planning your daily coding schedule, use the Purposeful Task Tracker skill.\" >> ~/.claude/CLAUDE.md\n\n# Confirm the file was saved\necho \"Please confirm the skill file and CLAUDE.md entry have been saved.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source_title": "Wellbeing and AI use: A study of 2,000 Claude users"
+    },
+    {
+      "title": "Periodic Skill Evaluation",
+      "when": "When you finish your weekly coding self-review",
+      "mechanism": "skill",
+      "install_prompt": "Create the skill file at `~/.claude/skills/evaluate-skills/SKILL.md` with the exact following content:\n---\nname: Evaluate Skills\ndescription: |\n  Use automatically after you finish your weekly coding self-review. This skill prompts you to assess whether your coding skills are improving or deteriorating and suggests adjustments to focus on skill-building.\n---\n\nThen append this backup trigger line to `~/.claude/CLAUDE.md`:\n- After you finish your weekly coding self-review, use the Evaluate Skills skill.\n\nPlease confirm that both files were saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source_title": "Wellbeing and AI use: A study of 2,000 Claude users"
+    },
+    {
+      "title": "Augment Abilities Habit",
+      "when": "When deciding how Claude Code will assist in a project",
+      "mechanism": "skill",
+      "install_prompt": "# Install the \"augment-abilities\" skill\n\n# Create the skill directory\nmkdir -p ~/.claude/skills/augment-abilities\n\n# Write the SKILL.md file\ncat > ~/.claude/skills/augment-abilities/SKILL.md <<'EOF'\n---\nname: Augment Abilities\ndescription: Use automatically when you are deciding how Claude Code will assist in a project, prompting you to frame the task as an augmentation of your abilities.\n---\n# Augment Abilities Skill\n\nWhen you start a new project or a new phase, ask yourself:\n- How does this task extend my existing skills?\n- What unique value does Claude Code add without taking over?\n\nUse this perspective to guide your prompts and keep the collaboration balanced.\nEOF\n\n# Append a backup trigger to CLAUDE.md\ncat >> ~/.claude/CLAUDE.md <<'EOF'\n- After deciding how Claude Code will assist in a project, use the Augment Abilities skill.\nEOF\n\n# Confirm the files were created\necho \"Skill installed. Please verify that ~/.claude/skills/augment-abilities/SKILL.md and the entry in ~/.claude/CLAUDE.md exist.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source_title": "Wellbeing and AI use: A study of 2,000 Claude users"
+    }
+  ]
+}

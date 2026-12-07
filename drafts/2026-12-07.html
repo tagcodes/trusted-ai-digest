@@ -1,0 +1,129 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trusted AI Digest 2026-12-07</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;padding:20px 16px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<tr><td style="padding:0 0 20px 0">
+  <h1 style="margin:0;font-size:22px;color:#111">Trusted AI Digest</h1>
+  <p style="margin:4px 0 0 0;font-size:14px;color:#666">Week of 2026-12-07 · 5 paste-once upgrades for Claude Code</p>
+</td></tr>
+
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Set Session Goal</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you start a new Claude Code session</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Install the &quot;Set Goal&quot; skill
+
+# 1. Create the skill file
+Write the following to `~/.claude/skills/set-goal/SKILL.md`:
+
+```yaml
+---
+name: Set Goal
+description: |
+  Use automatically when you start a new Claude Code session to set a clear, specific goal.
+---
+```
+
+# 2. Add a backup trigger
+Append this line to `~/.claude/CLAUDE.md`:
+
+- After starting a new Claude Code session, use the Set Goal skill.
+
+# 3. Confirmation
+Please confirm that both files have been saved.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/wellbeing-ai-use" style="color:#1a56db">Source: Wellbeing and AI use: A study of 2,000 Claude users</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Pause Before Opening</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you feel the urge to open Claude Code without a defined purpose.</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">Please create the skill file at ~/.claude/skills/pause-before-opening/SKILL.md with the following content:
+---
+name: Pause Before Opening
+description: |
+  Use automatically when you attempt to start a new Claude Code session without a defined purpose.
+---
+Then append the following backup trigger line to ~/.claude/CLAUDE.md:
+- After you attempt to start a new Claude Code session without a defined purpose, use the Pause Before Opening skill.
+Confirm that both files have been saved.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/wellbeing-ai-use" style="color:#1a56db">Source: Wellbeing and AI use: A study of 2,000 Claude users</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Purposeful Task Tracker</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When planning your daily coding schedule with Claude Code</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">mkdir -p ~/.claude/skills/purposeful-task-tracker &amp;&amp; cat &gt; ~/.claude/skills/purposeful-task-tracker/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Purposeful Task Tracker
+description: Use automatically after you create or edit your daily coding schedule with Claude Code, to log the purpose of each task instead of minutes.
+---
+# Purposeful Task Tracker
+
+When you finish planning your day, list each task with its purpose. Claude will record these purposes for later review.
+EOF
+
+# Append backup trigger to CLAUDE.md
+echo &quot;- After planning your daily coding schedule, use the Purposeful Task Tracker skill.&quot; &gt;&gt; ~/.claude/CLAUDE.md
+
+# Confirm the file was saved
+echo &quot;Please confirm the skill file and CLAUDE.md entry have been saved.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/wellbeing-ai-use" style="color:#1a56db">Source: Wellbeing and AI use: A study of 2,000 Claude users</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Periodic Skill Evaluation</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you finish your weekly coding self-review</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">Create the skill file at `~/.claude/skills/evaluate-skills/SKILL.md` with the exact following content:
+---
+name: Evaluate Skills
+description: |
+  Use automatically after you finish your weekly coding self-review. This skill prompts you to assess whether your coding skills are improving or deteriorating and suggests adjustments to focus on skill-building.
+---
+
+Then append this backup trigger line to `~/.claude/CLAUDE.md`:
+- After you finish your weekly coding self-review, use the Evaluate Skills skill.
+
+Please confirm that both files were saved.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/wellbeing-ai-use" style="color:#1a56db">Source: Wellbeing and AI use: A study of 2,000 Claude users</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Augment Abilities Habit</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When deciding how Claude Code will assist in a project</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Install the &quot;augment-abilities&quot; skill
+
+# Create the skill directory
+mkdir -p ~/.claude/skills/augment-abilities
+
+# Write the SKILL.md file
+cat &gt; ~/.claude/skills/augment-abilities/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Augment Abilities
+description: Use automatically when you are deciding how Claude Code will assist in a project, prompting you to frame the task as an augmentation of your abilities.
+---
+# Augment Abilities Skill
+
+When you start a new project or a new phase, ask yourself:
+- How does this task extend my existing skills?
+- What unique value does Claude Code add without taking over?
+
+Use this perspective to guide your prompts and keep the collaboration balanced.
+EOF
+
+# Append a backup trigger to CLAUDE.md
+cat &gt;&gt; ~/.claude/CLAUDE.md &lt;&lt;&#x27;EOF&#x27;
+- After deciding how Claude Code will assist in a project, use the Augment Abilities skill.
+EOF
+
+# Confirm the files were created
+echo &quot;Skill installed. Please verify that ~/.claude/skills/augment-abilities/SKILL.md and the entry in ~/.claude/CLAUDE.md exist.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/wellbeing-ai-use" style="color:#1a56db">Source: Wellbeing and AI use: A study of 2,000 Claude users</a></p>
+</td></tr>
+<tr><td style="padding:12px 0 0 0;font-size:12px;color:#888;border-top:1px solid #eee">Every tip comes from a verified person at an AI lab or an official company page.</td></tr>
+</table></body></html>
