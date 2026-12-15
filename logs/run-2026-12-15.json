@@ -1,0 +1,564 @@
+{
+  "feed_errors": [],
+  "dropped": [
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "Quoting Sarah Drasner",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "sqlite-utils 4.4",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "datasette-auth-atproto 0.1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "title": "datasette-graphql 3.2a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "title": "sqlite-utils 4.3",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "title": "Quoting Claude Model 4",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "title": "PSF Fundraiser campaign for 2026",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "title": "datasette-llama-server 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "title": "datasette 1.0a48",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "title": "Earshot: speech to text that stays on your device",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "title": "Quoting Anthropic",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "title": "datasette 0.65.7",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "title": "v2.1.347",
+      "reason": "extract failed: Groq HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\\n'"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "title": "v2.1.346",
+      "reason": "extract failed: Groq HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\\n'"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "title": "v2.1.345",
+      "reason": "extract failed: Groq HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\\n'"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Give the model verifiable work, start at High effort, and provide checks that can actually fail.",
+      "reason": "speaker '@ValsAI' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Ask the model to run self\u2011checks and report any divergences.",
+      "reason": "speaker '@ValsAI' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Generate multiple candidate solutions and let the model verify them against a check that can accept either.",
+      "reason": "speaker '@ValsAI' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Enable Persistent Mode for tasks that require up to 24\u202fhours of continuous reasoning.",
+      "reason": "speaker '@ArtificialAnlys' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Remember Persistent Mode roughly doubles token usage, so budget accordingly.",
+      "reason": "speaker '@cedric_chee' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Monitor persistent runs and manually stop the model when it should not continue.",
+      "reason": "speaker '@m__dehghani' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Use Astra for code review; it catches nearly twice as many real issues as previous models.",
+      "reason": "speaker '@github' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "practice": "Leverage Astra for multi\u2011file terminal tasks; it produces cleaner tool calls and fewer false refusals.",
+      "reason": "speaker '@FactoryDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Enable the async_tools flag so Claude can keep working while long tool calls run and you can steer it mid\u2011call",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Respond to a tool call with status:\"running\" and send the actual result later for the same call",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Enable async_tools in Managed Agents to access the public beta for built\u2011in, MCP, and custom tools",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Update the Claude SDK before using async tools, as older tool runners may execute every custom tool call",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Use auto mode with custom tools to receive an evaluated_permission field with each call",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Start and message Claude Code sessions directly from Claude Duet",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Configure approvals using policy files that include observe mode, per\u2011path rules, and risk classifiers",
+      "reason": "speaker 'ClaudeDevs' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "practice": "Leverage Claude Duet\u2019s availability across 150+ countries on Pro, Max, Ultra, and Team plans to access Claude Code globally",
+      "reason": "speaker 'claudeai' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/lovable/",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "practice": "Open the existing source code of a library before starting a rewrite and have the engineer explore it",
+      "reason": "speaker 'Fabian Hedin' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/lovable/",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "practice": "Run the same coding problem through many AI agents and discard any outputs that don\u2019t compile",
+      "reason": "speaker 'Fabian Hedin' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/lovable/",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "practice": "Measure memory usage of each preview build to quickly assess performance impact",
+      "reason": "speaker 'Fabian Hedin' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Split threshold errors into misses and false blocks when testing decision model guards",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Record confidence scores of decisions and print them alongside the result to baseline miss rate",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Repeat identical calls and compare probability outputs to detect drift",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Test guards with adversarial text both shown and hidden to gauge robustness",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Create a custom benchmark by looping tool calls, applying a threshold, and inspecting any steering text",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Set your own decision threshold using labeled data and scaffolded checks",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Route any decision with confidence within 0.14 to additional verification steps",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/decision-models-security/",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "practice": "Combine Gemini guard with shown tool results to reduce over\u2011blocking of legitimate calls",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Use async tool responses to handle long-running operations by returning status \"running\" and sending the result later",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Set permission_policy to auto for custom tools to get evaluated permission and avoid executing every call",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Enable risk detection in self\u2011hosted Managed Agents to flag credential misuse and auto\u2011pause agents",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Use LangSmith Managed Agents for scheduling, memory, sandboxes, and per\u2011user authentication",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Apply BM25 tool search, on\u2011demand schemas, stable cache prefixes, and trimmed page snapshots to reduce token usage",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Create \"minis\" in Gemini Agent to give each agent its own Workspace identity for isolated tasks",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "practice": "Use Tinker Serving's per\u2011token inference for LoRA checkpoints to run models efficiently",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Set a 300\u2011second client timeout for 8K, layer\u2011split and SVG requests",
+      "reason": "speaker '@_philschmid' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Exclude \"checkerboard\" and background\u2011color terms from prompts when generating alpha PNGs",
+      "reason": "speaker '@_philschmid' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Specify the thinking_level parameter (minimal, medium, high) to control edit precision",
+      "reason": "speaker '@_philschmid' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Include the SVG API parameter to receive layered SVG output",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Use exact HEX color values and named\u2011font control for precise color and typography edits",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Provide up to 14 reference images per request to guide style and content",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Verify exported assets before handoff when using custom reusable styles",
+      "reason": "speaker '@kimmonismus' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Apply multi\u2011turn editing, breaking complex edits into small, checkable steps",
+      "reason": "speaker '@m__dehghani' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Use the object\u2011level editor to select, restyle, resize, or erase specific objects",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "practice": "Leverage layer splitting (or one\u2011click object removal) to isolate objects for independent editing",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/apify/",
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "practice": "Give agents a dedicated wallet for payments even when they already have an API key",
+      "reason": "speaker 'Jan \u010curn' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/apify/",
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "practice": "Set a budget ceiling or price cap for jobs whose exact cost is unknown",
+      "reason": "speaker 'Jan \u010curn' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/apify/",
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "practice": "Implement a billing system that tracks usage and generates invoices for agent\u2011initiated tool calls",
+      "reason": "speaker 'Jan \u010curn' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Call Parallel's Lookback API to retrieve point-in-time search and extract results for a specific cutoff date when post-training forecasting agents need historical web data.",
+      "reason": "speaker 'Ipshita Agarwal' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Use Perplexity's Time Machine API to query the web as it existed on a chosen date, providing historical context for post-training agents that forecast future events.",
+      "reason": "speaker 'Aravind Srinivas' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Integrate Exa's Snapshot service to search the web as it was on any date, enabling model testing with hindsight data.",
+      "reason": "speaker 'Ryan Ahern' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Employ Epochal's Time Portal as a sandboxed, time-gated environment so agents can browse only the web state of a past date.",
+      "reason": "speaker 'Guodong Zhang' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Call Parallel's Decisions API to combine a decision model's output with point-in-time web search results for grounded decision making.",
+      "reason": "speaker 'Ipshita Agarwal' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Use Perplexity's Decisions API with web grounding to augment decision outputs with historical web context.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/time-travel/",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "practice": "Leverage Exa Decisions API to obtain decision recommendations grounded in point-in-time web data.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Adapt expert examples to resemble model outputs before supervised fine\u2011tuning (Finetuning with Sampling)",
+      "reason": "speaker 'Rehaan Ahmad' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Wrap Claude Code in a REPL and let it recursively split and process long inputs",
+      "reason": "speaker 'Daniel Kim' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Use a minimal bash\u2011only harness for Claude Code to reduce latency and cost",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Deploy MiniMax MFlashKV, an NVMe\u2011backed KV\u2011cache engine, to accelerate token generation",
+      "reason": "speaker 'RyanLeeMiniMax' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Enable vLLM sleep mode to shrink idle GPU memory from ~16\u202fGB to a few MB per GPU",
+      "reason": "speaker 'vllm_project' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Increase KV\u2011cache hit rate (e.g., from 70% to 94%) to cut inference cost dramatically",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "practice": "Swap to a hybrid attention/SSM layer (Ark) for ~90% less memory and ~3.8\u00d7 faster decode",
+      "reason": "speaker 'avivbick' not in registry"
+    }
+  ],
+  "practices": 24,
+  "cards": [
+    {
+      "title": "Restrict chats to trusted folders",
+      "when": "When starting a new chat in Claude Code",
+      "mechanism": "rule",
+      "install_prompt": "# Install Prompt\n# Append the following rule to your personal Claude configuration.\n\nFile: ~/.claude/CLAUDE.md\nAppend the line:\n- Only start chats in folders you trust, such as your home directory, to prevent unintended file access.\n\nPlease confirm that the file was saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source_title": "v2.1.341"
+    },
+    {
+      "title": "Monitor Warnings Skill",
+      "when": "When a plugin install fails or transcript save fails",
+      "mechanism": "skill",
+      "install_prompt": "# Install Monitor Warnings skill\n# Create the skill directory and file\nmkdir -p ~/.claude/skills/monitor-warnings\ncat > ~/.claude/skills/monitor-warnings/SKILL.md <<'EOF'\n---\nname: Monitor Warnings\ndescription: |\n  Use automatically when a plugin installation fails or a transcript save fails, showing the warning details.\n---\n# Monitor Warnings Skill\nThis skill watches Claude Code output for warnings about plugin installation failures and transcript save failures, and surfaces them prominently.\nEOF\n\n# Append a backup trigger line to the personal CLAUDE.md\ncat >> ~/.claude/CLAUDE.md <<'EOF'\n- After a plugin installation failure or transcript save failure, use the Monitor Warnings skill.\nEOF\n\n# Confirm the files were saved\nPlease confirm the files were saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source_title": "v2.1.340"
+    },
+    {
+      "title": "Audit Access Logs",
+      "when": "When you need to review recent sign\u2011ins, IP addresses, and user agents.",
+      "mechanism": "skill",
+      "install_prompt": "Create the file `~/.claude/skills/review-audit-events/SKILL.md` with the following content:\n\n```markdown\n---\nname: Review Audit Events\ndescription: |\n  Use automatically when you ask Claude Code to audit recent access logs, including sign\u2011ins, IP addresses, and user agents.\n---\nWhen you need to audit access to Claude Code, run this skill to fetch and summarize the latest audit events showing sign\u2011ins, IP address, and user agent information.\n```\n\nThen append this line to `~/.claude/CLAUDE.md`:\n\n- After you request an audit of access logs, use the Review Audit Events skill.\n\nConfirm that both files have been saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source_title": "v2.1.340"
+    },
+    {
+      "title": "Ask before mv",
+      "when": "When running mv in accept edits mode",
+      "mechanism": "rule",
+      "install_prompt": "Please open the file at ~/.claude/CLAUDE.md and append the following rule exactly as shown:\n\n- When accept edits mode is enabled, ask before every `mv` command.\n- Add an allow rule for headless runs: `allow Bash(mv *)`.\n\nAfter appending, save the file and respond with confirmation that the file was saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source_title": "v2.1.340"
+    },
+    {
+      "title": "Cancel Resumed Workflow",
+      "when": "When a workflow is resumed and you need to abort it",
+      "mechanism": "skill",
+      "install_prompt": "# Create the skill directory\nmkdir -p ~/.claude/skills/cancel-resumed-workflow\n\n# Write the skill definition\ncat > ~/.claude/skills/cancel-resumed-workflow/SKILL.md <<'EOF'\n---\nname: Cancel Resumed Workflow\ndescription: Use automatically after a workflow is resumed and you want to abort it with Esc.\n---\nPress Esc to cancel the resumed workflow.\nEOF\n\n# Append a backup trigger to your personal CLAUDE.md\ncat >> ~/.claude/CLAUDE.md <<'EOF'\n- After a workflow is resumed, use the Cancel Resumed Workflow skill.\nEOF\n\n# Ask Claude to confirm the files were saved\nPlease confirm that the skill file and CLAUDE.md entry have been saved.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source_title": "v2.1.340"
+    }
+  ]
+}
