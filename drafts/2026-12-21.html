@@ -1,0 +1,97 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trusted AI Digest 2026-12-21</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;padding:20px 16px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<tr><td style="padding:0 0 20px 0">
+  <h1 style="margin:0;font-size:22px;color:#111">Trusted AI Digest</h1>
+  <p style="margin:4px 0 0 0;font-size:14px;color:#666">Week of 2026-12-21 · 5 paste-once upgrades for Claude Code</p>
+</td></tr>
+
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Main Request First</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When beginning a Claude Code session</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">Create the skill directory and file:
+Path: ~/.claude/skills/main-request-first/SKILL.md
+Content:
+---
+name: Main Request First
+description: |
+  Use automatically when starting a new Claude Code session to place the primary task at the very beginning of the conversation.
+---
+Add a backup trigger line to ~/.claude/CLAUDE.md:
+- After starting a new Claude Code session, use the Main Request First skill.
+
+Please confirm that both files were saved successfully.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026" style="color:#1a56db">Source: Anthropic Economic Index data release: December 2026</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Auto API Docs Search</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you ask for API docs during coding</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Create the skill directory
+mkdir -p ~/.claude/skills/api-doc-search
+
+# Write the SKILL.md file
+cat &gt; ~/.claude/skills/api-doc-search/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: API Docs Search
+description: Use automatically when you request API documentation in a terminal session.
+---
+# API Docs Search Skill
+This skill leverages the built‑in Claude Platform plugin to search the Claude API docs while you code. It will automatically run when you ask for API documentation. You can turn it off anytime with the `/plugin` command.
+EOF
+
+# Append a backup trigger line to your personal CLAUDE.md
+cat &gt;&gt; ~/.claude/CLAUDE.md &lt;&lt;&#x27;EOF&#x27;
+- After you request API documentation, use the API Docs Search skill.
+EOF
+
+# Ask Claude to confirm the files were saved
+echo &quot;Please confirm the skill file and CLAUDE.md entry have been saved.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349" style="color:#1a56db">Source: v2.1.349</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Safe Piped Shell Execution</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you write a ! line that includes a pipe (|)</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">mkdir -p ~/.claude/skills/safe-piped-shell-execution &amp;&amp; cat &gt; ~/.claude/skills/safe-piped-shell-execution/SKILL.md &lt;&lt;&#x27;EOF&#x27;
+---
+name: Safe Piped Shell Execution
+description: Use automatically when a ! shell line contains a pipe (|) with multiple arguments, ensuring only trusted arguments are passed.
+---
+# This skill ensures you only pass trusted arguments to piped shell commands.
+EOF
+
+# Append backup trigger to CLAUDE.md
+printf &#x27;\n- After a ! line with a pipe, use the Safe Piped Shell Execution skill.\n&#x27; &gt;&gt; ~/.claude/CLAUDE.md
+
+echo &quot;Please confirm the skill file and CLAUDE.md were saved correctly.&quot;</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" style="color:#1a56db">Source: v2.1.348</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Full Stack Review</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When you need a comprehensive review of all changes from main to HEAD, including uncommitted work.</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111">Please create the following file:\nPath: ~/.claude/commands/full-stack-review.md\nContent:\n# /full-stack-review\n\nRun a comprehensive code review from origin/main...HEAD including uncommitted changes.\n\nSteps:\n1. Execute `/code-review origin/main...HEAD plus uncommitted changes`.\n\nAfter saving, reply with &quot;File saved&quot; to confirm.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" style="color:#1a56db">Source: v2.1.347</a></p>
+</td></tr>
+<tr><td style="padding:0 0 28px 0">
+  <h2 style="margin:0 0 6px 0;font-size:19px;line-height:1.3;color:#111">Increase Subagent Limit</h2>
+  <p style="margin:0 0 6px 0;font-size:15px;color:#111"><b>Anthropic, Official page</b></p>
+  <p style="margin:0 0 12px 0;font-size:15px;color:#444">When: When your workflow spawns many subagents and hits the default cap.</p>
+  <p style="margin:0 0 6px 0;font-size:14px;color:#111">Paste once. Claude will do this automatically from now on:</p>
+  <pre style="margin:0 0 10px 0;padding:12px;background:#f4f4f2;border:1px solid #ddd;border-radius:6px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#111"># Install rule for increasing concurrent subagents
+# File: ~/.claude/CLAUDE.md
+# Append this rule:
+- When you need more concurrent subagents than the default, set the environment variable CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS to the desired limit.
+Please confirm the rule was saved to ~/.claude/CLAUDE.md.</pre>
+  <p style="margin:0;font-size:13px"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349" style="color:#1a56db">Source: v2.1.349</a></p>
+</td></tr>
+<tr><td style="padding:12px 0 0 0;font-size:12px;color:#888;border-top:1px solid #eee">Every tip comes from a verified person at an AI lab or an official company page.</td></tr>
+</table></body></html>

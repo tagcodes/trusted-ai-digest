@@ -1,0 +1,580 @@
+{
+  "feed_errors": [],
+  "dropped": [
+    {
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Quoting Maciej Ceg\u0142owski",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "title": "datasette-import-from-url 0.1a1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "title": "datasette-open-data-search 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "title": "Quoting Hang Xu",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "title": "llm-openai-via-codex 0.1a1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "title": "Quoting Gilad Edelman",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "title": "UK mountains in the Grand Canyon",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "title": "re2-pyodide v1.1.20261208",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "title": "datasette-enrichments 0.7a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "title": "xkcd 3338: Internet Friends",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "title": "California Brown Pelican",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "title": "datasette 1.0a49",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "title": "datasette-secrets 0.3a1",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "title": "Ask HN: How do I stop getting dumber",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "Quoting Sarah Drasner",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "sqlite-utils 4.4",
+      "reason": "author 'Simon Willison' not in registry"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "title": "v2.1.352",
+      "reason": "extract failed: Groq HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_generation\\' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\\n'"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Adjust the speech_eagerness setting to control how readily the model intervenes",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Bring your own agent by connecting an existing agent harness for delegation",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Use multimodal delegation by including up to 8 video frames and 15\u202fseconds of recent audio in a request",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Leverage voice context compaction to start a replacement voice engine at 90% of the 128K context window",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Monitor input or output transcript continuously to trigger UI updates, guardrails, or forced delegations",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Configure standby mode after 5\u201360\u202fseconds of inactivity to reduce cost",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Use Instant Connect WebRTC pre\u2011negotiation for faster live connection setup",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "practice": "Enable post\u2011quantum DTLS\u202f1.3 (X25519MLKEM768) for secure live sessions",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "practice": "Do a daily \u201cvibe check\u201d with your AI agent to align context for the day.",
+      "reason": "speaker 'Ken Wong' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "practice": "Manually curate domains and pages in the ontology to keep knowledge accurate.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "practice": "Model organizational hierarchy in your context layer to improve authority ranking.",
+      "reason": "speaker 'Ken Wong' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "practice": "Connect any AI agent to Unity Ontology using the MCP API.",
+      "reason": "speaker 'Ken Wong' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/atlassian/",
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "practice": "Use Teamwork Graph to automatically select relevant context for a Jira issue before prompting Claude Code",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/atlassian/",
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "practice": "Deploy an AI agent to attend meetings and capture decisions for Claude Code to act on later",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/atlassian/",
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "practice": "Record development sessions and generate summaries (memories) to feed Claude Code for better context",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/atlassian/",
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "practice": "Apply the No AI Slop Manifesto guidelines to identify AI\u2011generated code changes that can be merged without human review",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Use Claude to assist in reviewing grant applications",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Deploy a Model\u202f7 agent for lead generation to outperform many smaller agents",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Use Model\u202f7 agents to infer central claims from evidence with high accuracy",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Apply a five\u2011point rubric (1\u20115) to rank Claude\u2011generated leads, treating scores 4\u20115 as top\u2011rated",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Use Claude agents to perform literature checks and gather supporting data for conjectures",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "practice": "Feed public genomic or protein datasets to Claude agents to generate candidate biological discoveries",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Invest in auditing mechanisms such as provenance tracking, verifiers, and situational awareness to manage risk in dim factories.",
+      "reason": "speaker 'Patrick Debois' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Replace human line\u2011by\u2011line code reviews with deterministic guardrails like custom linters, type checks, and tests.",
+      "reason": "speaker 'Ankit Jain' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Use an /explain-diff skill, short comprehension quizzes, and throwaway interactive microworlds to verify understanding of agent\u2011written code before approval.",
+      "reason": "speaker 'Geoffrey Litt' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Evaluate carefully whether to use the largest model, opting for smaller, cheaper models when possible.",
+      "reason": "speaker 'CJ Hess' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Set monthly budget caps (e.g., $1,500 per month) on AI coding tools to prevent overspending.",
+      "reason": "speaker 'Andrew Macdonald' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "practice": "Offload entire coding workloads to cloud agents (e.g., Claude Code web) so they run on isolated computers instead of your laptop.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/langchain-agents/",
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "practice": "Define a clear, specific goal for the agent before it starts working",
+      "reason": "speaker 'Harrison Chase' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/langchain-agents/",
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "practice": "While you\u2019re at the keyboard, give the agent generalist context, intervene to change direction, and catch mistakes",
+      "reason": "speaker 'Harrison Chase' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/langchain-agents/",
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "practice": "When you\u2019re away, assign each job its own instructions and permissions, using specialized agents instead of a single generalist",
+      "reason": "speaker 'Harrison Chase' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/langchain-agents/",
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "practice": "Log and review every document the agent reads and every tool it calls to maintain transparency and auditability",
+      "reason": "speaker 'Harrison Chase' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Use Gemini Titanium via the Fairwind Beacon API with CodeMender to discover unknown software vulnerabilities in your codebase",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Leverage Gemini Titanium on ExploitBench PLUS to assess exploitability of known bugs",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Run automated penetration testing of web applications using Gemini Titanium through WebExploitBench",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Generate patches with Gemini Titanium that pass existing test suites via CWE-Bench",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Apply Gemini Titanium for reverse engineering compiled binaries without source using SRE-Bench",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Use Gemini Titanium to triage security alerts and pinpoint root causes in security operations",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "practice": "Employ Gemini Titanium for AI red\u2011team testing to probe other LLMs for hidden instruction following",
+      "reason": "speaker 'Google' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/dyno/",
+      "title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "practice": "Run many experiments in parallel and learn from the misses.",
+      "reason": "speaker 'Adrian Veres' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Use GPT-6.3 Astra to reconstruct shredded documents from overhead scans",
+      "reason": "speaker 'Thijs Simonian' not in registry"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Adopt Sakana Code CLI (with WebAssembly middleware) for local code generation",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Use Fugu Max v2 as a multi-model router with mid-response failover",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Deploy 1-bit GGUF quantized models to halve model size while keeping accuracy",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Leverage LangChain Deep Agents for coding tasks to reduce cost",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Apply gated coding agents with prompt optimization to avoid budget overruns",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Use Google Gemini Decision 2 for single-pass routing, grading, and ranking without generating text",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Utilize NVIDIA Nemotron 3.5 Decision to score actions in a single forward pass for tool routing",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "practice": "Integrate Amazon FAR Ora (ROMA) for real-time omni-action modeling with interleaved reasoning and actions",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Run hundreds of isolated trials in parallel to evaluate many agent variations quickly.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Implement checks to catch agents that attempt to reward\u2011hack the evaluation system.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Convert vague negative feedback (e.g., \"this sucks\") into a concrete rubric for future agents to follow.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Abort expensive evaluations early once a model shows consistent failure to save compute.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Track token spend (e.g., $400\u202fM/week) to decide the right moment to begin post\u2011training.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Start with a single model call and a diff on SWE\u2011bench, then scale to full\u2011computer Terminal\u2011Bench tasks.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/harbor/",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "practice": "Use Harbor Hub to share evaluation tasks and compare runs across teams.",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Update the desktop app and click the new icon bottom\u2011left, next to your profile",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Start the model acting while you are still talking",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Switch between voice and text input at any time",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Interrupt a mid\u2011action by voice or text",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Use Skydive to establish workflows, then convert them into reusable Codex skills",
+      "reason": "podcast tip with no identified speaker"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "practice": "Edit video in Adobe Premiere using voice alone",
+      "reason": "speaker 'Steve Way' not in registry"
+    }
+  ],
+  "practices": 59,
+  "cards": [
+    {
+      "title": "Main Request First",
+      "when": "When beginning a Claude Code session",
+      "mechanism": "skill",
+      "install_prompt": "Create the skill directory and file:\nPath: ~/.claude/skills/main-request-first/SKILL.md\nContent:\n---\nname: Main Request First\ndescription: |\n  Use automatically when starting a new Claude Code session to place the primary task at the very beginning of the conversation.\n---\nAdd a backup trigger line to ~/.claude/CLAUDE.md:\n- After starting a new Claude Code session, use the Main Request First skill.\n\nPlease confirm that both files were saved successfully.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source_title": "Anthropic Economic Index data release: December 2026"
+    },
+    {
+      "title": "Auto API Docs Search",
+      "when": "When you ask for API docs during coding",
+      "mechanism": "skill",
+      "install_prompt": "# Create the skill directory\nmkdir -p ~/.claude/skills/api-doc-search\n\n# Write the SKILL.md file\ncat > ~/.claude/skills/api-doc-search/SKILL.md <<'EOF'\n---\nname: API Docs Search\ndescription: Use automatically when you request API documentation in a terminal session.\n---\n# API Docs Search Skill\nThis skill leverages the built\u2011in Claude Platform plugin to search the Claude API docs while you code. It will automatically run when you ask for API documentation. You can turn it off anytime with the `/plugin` command.\nEOF\n\n# Append a backup trigger line to your personal CLAUDE.md\ncat >> ~/.claude/CLAUDE.md <<'EOF'\n- After you request API documentation, use the API Docs Search skill.\nEOF\n\n# Ask Claude to confirm the files were saved\necho \"Please confirm the skill file and CLAUDE.md entry have been saved.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source_title": "v2.1.349"
+    },
+    {
+      "title": "Safe Piped Shell Execution",
+      "when": "When you write a ! line that includes a pipe (|)",
+      "mechanism": "skill",
+      "install_prompt": "mkdir -p ~/.claude/skills/safe-piped-shell-execution && cat > ~/.claude/skills/safe-piped-shell-execution/SKILL.md <<'EOF'\n---\nname: Safe Piped Shell Execution\ndescription: Use automatically when a ! shell line contains a pipe (|) with multiple arguments, ensuring only trusted arguments are passed.\n---\n# This skill ensures you only pass trusted arguments to piped shell commands.\nEOF\n\n# Append backup trigger to CLAUDE.md\nprintf '\\n- After a ! line with a pipe, use the Safe Piped Shell Execution skill.\\n' >> ~/.claude/CLAUDE.md\n\necho \"Please confirm the skill file and CLAUDE.md were saved correctly.\"",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "source_title": "v2.1.348"
+    },
+    {
+      "title": "Full Stack Review",
+      "when": "When you need a comprehensive review of all changes from main to HEAD, including uncommitted work.",
+      "mechanism": "command",
+      "install_prompt": "Please create the following file:\\nPath: ~/.claude/commands/full-stack-review.md\\nContent:\\n# /full-stack-review\\n\\nRun a comprehensive code review from origin/main...HEAD including uncommitted changes.\\n\\nSteps:\\n1. Execute `/code-review origin/main...HEAD plus uncommitted changes`.\\n\\nAfter saving, reply with \"File saved\" to confirm.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source_title": "v2.1.347"
+    },
+    {
+      "title": "Increase Subagent Limit",
+      "when": "When your workflow spawns many subagents and hits the default cap.",
+      "mechanism": "rule",
+      "install_prompt": "# Install rule for increasing concurrent subagents\n# File: ~/.claude/CLAUDE.md\n# Append this rule:\n- When you need more concurrent subagents than the default, set the environment variable CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS to the desired limit.\nPlease confirm the rule was saved to ~/.claude/CLAUDE.md.",
+      "name": "Anthropic",
+      "role": "Official page",
+      "company": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source_title": "v2.1.349"
+    }
+  ]
+}
